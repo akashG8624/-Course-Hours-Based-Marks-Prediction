@@ -1,0 +1,94 @@
+/* Full-page gradient background */
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #2e0656, #2c1f55);
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+/* Main form container */
+.formdata {
+  max-width: 520px;
+  margin: 70px auto;
+  padding: 35px;
+  border-radius: 18px;
+  background: rgba(22, 19, 162, 0.18);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.25);
+  animation: slideFade 0.6s ease-in-out;
+}
+
+/* Form labels */
+.formdata .form-label {
+  color: #6b0d0d;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+/* Inputs */
+.formdata .form-control {
+  background: rgba(255, 255, 255, 0.25);
+  border: none;
+  border-radius: 10px;
+  padding: 12px;
+  color: #000000;
+  transition: all 0.35s ease;
+}
+
+/* Placeholder */
+.formdata .form-control::placeholder {
+  color: #7c6161;
+}
+
+/* Focus glow */
+.formdata .form-control:focus {
+  background: rgba(103, 102, 97, 0.35);
+  box-shadow: 0 0 0 3px rgba(0, 255, 200, 0.35);
+  color: #000000;
+}
+
+/* File input */
+.formdata input[type="file"] {
+  padding: 10px;
+  cursor: pointer;
+}
+
+/* Submit button */
+.formdata button {
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px;
+  border-radius: 30px;
+  border: none;
+  font-weight: 700;
+  letter-spacing: 1px;
+  background: linear-gradient(135deg, #00f260, #0575e6);
+  color: #e93407;
+  transition: all 0.4s ease;
+}
+
+/* Button hover */
+.formdata button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(0, 242, 96, 0.45);
+}
+
+/* Entry animation */
+@keyframes slideFade {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Mobile responsiveness */
+@media (max-width: 576px) {
+  .formdata {
+    margin: 40px 15px;
+    padding: 25px;
+  }
+}
